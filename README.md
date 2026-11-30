@@ -94,3 +94,11 @@ independently tested.
 
 See the accompanying LICENSE file and third-party
 license notices.
+
+## All DiscreteMathCalculator Distributions
+
+| Platform | Compiled Application | Source Code |
+|---|---|---|
+| macOS ARM64 | [Download](https://github.com/williamford35/DiscreteMathCalculator-macOS) | [Source](https://github.com/williamford35/DiscreteMathCalculator-macOS-Source) |
+| Windows x86-64 | [Download](https://github.com/williamford35/DiscreteMathCalculator-Windows) | [Source](https://github.com/williamford35/DiscreteMathCalculator-Windows-Source) |
+| Linux x86-64 | [Download](https://github.com/williamford35/DiscreteMathCalculator-Linux-x64) | [Source](https://github.com/williamford35/DiscreteMathCalculator-Linux-x64-Source) |
